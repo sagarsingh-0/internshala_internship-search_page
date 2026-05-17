@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/internships",
+      "destination": "https://internshala.com/hiring/search"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

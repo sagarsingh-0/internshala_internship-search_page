@@ -1,0 +1,264 @@
+/* ─── Header ─────────────────────────────────────────── */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+}
+
+.header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.header__logo-blue {
+  font-size: 22px;
+  font-weight: 800;
+  color: #006fa9;
+  letter-spacing: -0.5px;
+}
+
+.header__logo-orange {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ee6c2a;
+  letter-spacing: -0.5px;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.header__nav-link {
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  background: none;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s, background 0.2s;
+}
+
+.header__nav-link:hover {
+  color: #006fa9;
+  background: #f0f7fc;
+}
+
+.header__nav-link--active {
+  color: #006fa9;
+  border-bottom: 2px solid #006fa9;
+  border-radius: 0;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.btn-login {
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #006fa9;
+  background: #fff;
+  border: 2px solid #006fa9;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.btn-login:hover {
+  background: #006fa9;
+  color: #fff;
+}
+
+.btn-register {
+  padding: 6px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  background: #006fa9;
+  border: 2px solid #006fa9;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-register:hover {
+  background: #005a8a;
+  border-color: #005a8a;
+}
+
+/* ─── Hero Banner ─────────────────────────────────────── */
+.hero {
+  background: linear-gradient(135deg, #f0f7fc 0%, #e8f4f8 100%);
+  border-bottom: 1px solid #dbeafe;
+  text-align: center;
+  padding: 28px 20px 22px;
+}
+
+.hero__total {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 4px;
+}
+
+.hero__total span {
+  color: #006fa9;
+}
+
+.hero__subtitle {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+/* ─── Breadcrumb ──────────────────────────────────────── */
+.breadcrumb {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px 0;
+  font-size: 13px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.breadcrumb a {
+  color: #006fa9;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+/* ─── Main Layout ─────────────────────────────────────── */
+.main-layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.main-layout__content {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ─── Active Filter Tags ──────────────────────────────── */
+.active-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.active-filter-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  background: #eff6ff;
+  color: #006fa9;
+  border: 1px solid #bfdbfe;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.active-filter-tag button {
+  background: none;
+  border: none;
+  color: #006fa9;
+  cursor: pointer;
+  padding: 0;
+  font-size: 14px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+}
+
+.active-filter-tag button:hover {
+  color: #c53030;
+}
+
+/* ─── Responsive ──────────────────────────────────────── */
+@media (max-width: 768px) {
+  .header__nav {
+    display: none;
+  }
+
+  .header__actions {
+    gap: 6px;
+  }
+
+  .main-layout {
+    flex-direction: column;
+    padding: 14px;
+    gap: 16px;
+  }
+
+  .filter-panel {
+    width: 100%;
+    position: static;
+  }
+
+  .card__meta {
+    gap: 10px;
+  }
+
+  .hero__total {
+    font-size: 18px;
+  }
+
+  .btn-login,
+  .btn-register {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header__logo-blue,
+  .header__logo-orange {
+    font-size: 18px;
+  }
+
+  .card__top {
+    flex-direction: column-reverse;
+  }
+
+  .card__logo,
+  .card__logo--fallback {
+    width: 40px;
+    height: 40px;
+  }
+}
